@@ -1,0 +1,14 @@
+{
+  "backbone": "convnext_small",
+  "dropout": 0.1,
+  "image_size": null,
+  "image_mean": null,
+  "image_std": null,
+  "train_repeat_factor": 2,
+  "texture_mode": "valid_patch",
+  "texture_crop_scale_min": 0.18,
+  "texture_crop_scale_max": 0.55,
+  "lr_scheduler": "cosine_restart",
+  "restart_t0": 10,
+  "restart_tmult": 2
+}

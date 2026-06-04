@@ -1,0 +1,12 @@
+{
+  "backbone": "convnext_tiny",
+  "dropout": 0.1,
+  "image_size": null,
+  "image_mean": null,
+  "image_std": null,
+  "train_repeat_factor": 1,
+  "texture_mode": "valid_patch",
+  "texture_crop_scale_min": 0.18,
+  "texture_crop_scale_max": 0.55,
+  "lr_scheduler": "cosine"
+}

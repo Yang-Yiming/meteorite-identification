@@ -1,0 +1,21 @@
+{
+  "by_label": {
+    "0": 200,
+    "1": 200
+  },
+  "by_source": {
+    "myval": 25,
+    "train": 375
+  },
+  "candidate_count": 5426,
+  "feature_backend": "stats",
+  "lambda": 0.1,
+  "method": "density_ratio_ulsif",
+  "mode": "topk",
+  "n_centers": 100,
+  "output": "analysis/testlike_density_topk/test_like_val_density.csv",
+  "sigma": "auto",
+  "stratified": true,
+  "test_anchor_count": 184,
+  "top_n": 400
+}

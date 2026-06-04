@@ -1,0 +1,19 @@
+{
+  "by_label": {
+    "0": 200,
+    "1": 200
+  },
+  "by_source": {
+    "myval": 55,
+    "train": 345
+  },
+  "candidate_count": 5426,
+  "feature_backend": "stats",
+  "final_mmd2": 0.007419363143718993,
+  "method": "mmd_greedy",
+  "output": "analysis/testlike_mmd/test_like_val_mmd.csv",
+  "sigma": "auto",
+  "stratified": true,
+  "test_anchor_count": 184,
+  "top_n": 400
+}

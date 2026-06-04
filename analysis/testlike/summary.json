@@ -1,0 +1,57 @@
+{
+  "actual_clusters": 24,
+  "by_source": {
+    "mytest": 3955,
+    "myval": 332,
+    "test": 194,
+    "train": 5094
+  },
+  "candidate_sources": [
+    "myval",
+    "train"
+  ],
+  "cluster_val_by_label": {
+    "0": 214,
+    "1": 186
+  },
+  "cluster_val_by_source": {
+    "myval": 39,
+    "train": 361
+  },
+  "clusters": 24,
+  "dino_model": null,
+  "feature_backend": "stats",
+  "feature_rows": 9575,
+  "feature_sources": [
+    "mytest",
+    "myval",
+    "test",
+    "train"
+  ],
+  "fit_sources": [
+    "mytest",
+    "myval",
+    "test",
+    "train"
+  ],
+  "manifest_rows": 9579,
+  "not_stone_txt": "post_process/not-stone.txt",
+  "outputs": {
+    "cluster_summary": "analysis/testlike/cluster_summary.csv",
+    "cluster_val": "analysis/testlike/test_like_val_cluster.csv",
+    "manifest": "analysis/testlike/manifest.csv",
+    "scores": "analysis/testlike/test_like_scores.csv",
+    "top_val": "analysis/testlike/test_like_val_top.csv",
+    "weighted_val": "analysis/testlike/test_like_val_weighted.csv"
+  },
+  "test_anchor_count": 184,
+  "top_n": 400,
+  "top_val_by_label": {
+    "0": 200,
+    "1": 200
+  },
+  "top_val_by_source": {
+    "myval": 29,
+    "train": 371
+  }
+}

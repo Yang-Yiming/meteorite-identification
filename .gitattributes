@@ -1,0 +1,3 @@
+train/outputs/small_rpt2_restart_40ep/epoch_10.pt filter=lfs diff=lfs merge=lfs -text
+train/outputs/sweep_texture/last.pt filter=lfs diff=lfs merge=lfs -text
+train/outputs/tex_small_rpt2/last.pt filter=lfs diff=lfs merge=lfs -text

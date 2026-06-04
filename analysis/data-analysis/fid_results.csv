@@ -1,0 +1,4 @@
+set1,n1,set2,n2,fid,delta_vs_train
+train (all),5094,test,194,708.4185,0.0
+test_like_val_top,400,test,194,677.1099,-31.308599999999956
+test_like_val_cluster,400,test,194,690.247,-18.171500000000037

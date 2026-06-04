@@ -1,0 +1,24 @@
+# ── Training ──────────────────────────────────────────
+torch
+torchvision
+timm
+pandas
+scikit-learn
+scipy
+
+# ── Preprocessing (SAM3 segmentation) ────────────────
+modelscope
+opencv-python
+scikit-image
+pyyaml
+addict
+tqdm
+git+https://github.com/facebookresearch/sam3.git
+
+# ── Core utilities (used by both) ────────────────────
+requests
+pillow
+numpy
+
+# ── External data collection (optional) ──────────────
+# ddgs
